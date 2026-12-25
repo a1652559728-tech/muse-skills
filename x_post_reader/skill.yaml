@@ -1,0 +1,5 @@
+name: "x_post_reader"
+title: "读 X 帖"
+description: "读取并解读 X/Twitter 公开推文和长文，无需登录或 API key。用户发来 x.com 链接要求解读、总结或提取内容时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
