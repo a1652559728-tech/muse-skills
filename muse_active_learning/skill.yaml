@@ -1,0 +1,5 @@
+name: "muse_active_learning"
+title: "自主学习"
+description: "遇到不会的任务时自己去 GitHub 等公开来源寻找解决方案，验证后将成功经验沉淀成技能，让 Muse 不断积累新能力。"
+category: "Work and knowledge"
+include_in_prompt: true
